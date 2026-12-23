@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloader_code": "2873326",
   "download_url": "https://github.com/ScuzaaV1/squza-tv/releases/download/latest/Skynet_TV.apk",
   "message": "New version available with faster playback and bug fixes.",
-  "force": false
+  "force": true
 }
